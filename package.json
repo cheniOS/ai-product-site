@@ -1,0 +1,9 @@
+{
+  "name": "ai-tool-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix ai-product-site",
+    "build": "npm run build --prefix ai-product-site",
+    "start": "npm run start --prefix ai-product-site"
+  }
+}

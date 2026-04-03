@@ -1,0 +1,15 @@
+.DS_Store
+.playwright-mcp/
+
+# Next.js app (monorepo subfolder)
+ai-product-site/node_modules/
+ai-product-site/.next/
+ai-product-site/out/
+ai-product-site/.env*
+ai-product-site/.vercel/
+ai-product-site/test-results/
+ai-product-site/playwright-report/
+ai-product-site/*.tsbuildinfo
+ai-product-site/npm-debug.log*
+ai-product-site/yarn-debug.log*
+ai-product-site/yarn-error.log*

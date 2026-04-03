@@ -1,0 +1,166 @@
+{
+  "source": {
+    "search_keyword": "上海车衣",
+    "search_page_url": "https://www.douyin.com/jingxuan/search/%E4%B8%8A%E6%B5%B7%E8%BD%A6%E8%A1%A3?type=video",
+    "captured_at": "2026-04-01",
+    "notes": [
+      "前 9 条来自 Cursor 内置浏览器当前「视频」筛选结果快照（与你在页面上看到的顺序一致）。",
+      "卡片上的数字为搜索列表展示的互动量（心形旁，通常为点赞/热度；抖音前端未在列表中单独标注「播放量」）。",
+      "video_page_url 由 Playwright 在同一关键词搜索结果 DOM 中按标题匹配得到。",
+      "第 10–15 条为在同一搜索 URL 下额外滚载得到的视频，便于凑满 15 条参考。",
+      "cover_image_url 来自搜索结果卡片内 img.src（douyinpic CDN），含签名参数；长期外链可能被限制或失效，重要素材建议自行下载备份。"
+    ]
+  },
+  "videos": [
+    {
+      "rank": 1,
+      "duration": "01:01",
+      "likes_or_heat": "13",
+      "title": "金山区 奥迪A6让我们一起看看车衣到底能不能防止剐蹭 、免材料免工时售后#上海汽车贴膜 #上海隐形车衣",
+      "author": "上海明达贴膜",
+      "published": "6天前",
+      "video_page_url": "https://www.douyin.com/video/7621584661991540721",
+      "cover_image_url": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o8TA80FpeEcEpAF7oJeI9t6AAiBughfDp2TDEX~tplv-dy-resize-origshort-autoq-75:330.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_SEARCH&sc=cover&se=false&x-expires=2090415600&x-signature=zU0XMuDVjADIjzxlhgdk9FFYEKk%3D"
+    },
+    {
+      "rank": 2,
+      "duration": "02:59",
+      "likes_or_heat": "4",
+      "title": "上海BOP保镖车衣 小米YU7贴膜团购 #车衣 #隐形车衣 #上海贴车衣 #bop保镖隐形车衣",
+      "author": "BOP隐形车衣上海工厂店（浦东）",
+      "published": "3天前",
+      "video_page_url": "https://www.douyin.com/video/7622643783129243365",
+      "cover_image_url": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015c000-ce/o8fJlNTgS9DGWCHJgz8EieIWLBA7eGkTVwvrKQ~tplv-dy-resize-origshort-autoq-75:330.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_SEARCH&sc=cover&se=false&x-expires=2090415600&x-signature=DyU3A51lI3Jr%2FHgLHNjtdudFU60%3D"
+    },
+    {
+      "rank": 3,
+      "duration": "00:54",
+      "likes_or_heat": "2",
+      "title": "上海BOP保镖隐形车衣！ 贴膜排队预约！直播间享受优惠！#车衣#上海贴车衣 #Bop保镖 #膜特汽车贴膜 #隐形车衣",
+      "author": "BOP隐形车衣上海工厂店（浦东）",
+      "published": "2天前",
+      "video_page_url": "https://www.douyin.com/video/7623024627489401829",
+      "cover_image_url": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015c000-ce/ookA22EnIIpZU5IvKciMBYEPHPpsiAaxbipSB~tplv-dy-resize-origshort-autoq-75:330.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_SEARCH&sc=cover&se=false&x-expires=2090415600&x-signature=vBS0fNs%2FFxCgKafpyeWbnDiqAsU%3D"
+    },
+    {
+      "rank": 4,
+      "duration": "00:47",
+      "likes_or_heat": "1",
+      "title": "千万别贴劣质车衣！ #威固 #隐形车衣 #上海贴膜#撸车日常 #贴好膜",
+      "author": "VKOOL威固7V上海骁众汽车贴膜旗舰店",
+      "published": "3天前",
+      "video_page_url": "https://www.douyin.com/video/7622613444713889417",
+      "cover_image_url": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015/oo1oEAAFbIb129Dg5UAyLZQPMK7ODfUBCRfptR~tplv-dy-resize-origshort-autoq-75:330.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_SEARCH&sc=cover&se=false&x-expires=2090415600&x-signature=E5xlAtVJEjHlRdrMVkKSfXRZ9RI%3D"
+    },
+    {
+      "rank": 5,
+      "duration": "03:56",
+      "likes_or_heat": "0",
+      "title": "一个视频把车衣踩坑 全部给你讲明白！ 我们上海跃通用的进口安装液，我敢直接喝给你看！ 中央净水设施，清洗用的水都是可以喝的，我也敢喝给你看！ 如果您最近想装贴车衣，要把这个视频看完，能帮你规避大部分贴车衣的坑！ #上海汽车贴膜 #上海汽车贴膜哪家好 #上海汽车贴膜改色 #上海汽车贴膜店 #上海汽车贴膜推荐",
+      "author": "上海跃通膜方XPEL1号店",
+      "published": "1天前",
+      "video_page_url": "https://www.douyin.com/video/7622663595674946851",
+      "cover_image_url": "https://p9-pc-sign.douyinpic.com/tos-cn-i-dy/a0192645f5be4cab8b862c88604cc81e~tplv-dy-resize-origshort-autoq-75:330.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_SEARCH&sc=cover&se=false&x-expires=2090415600&x-signature=BU57jjnOjIkpxLGO579sapR3R2M%3D"
+    },
+    {
+      "rank": 6,
+      "duration": "00:18",
+      "likes_or_heat": "0",
+      "title": "上海10mil隐形车衣2999#车衣 #透明车衣 #漆面保护膜 #TPU",
+      "author": "车乐汽车贴膜",
+      "published": "1天前",
+      "video_page_url": "https://www.douyin.com/video/7623435666760182905",
+      "cover_image_url": "https://p3-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/oUhPUEWBUIMrAAqD9oAiBAYiBcPvaA4liiHPL~tplv-dy-resize-origshort-autoq-75:330.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_SEARCH&sc=cover&se=false&x-expires=2090415600&x-signature=6mo9Ma%2ByLEFGjJzERSPevr1xy%2Fk%3D"
+    },
+    {
+      "rank": 7,
+      "duration": "00:22",
+      "likes_or_heat": "0",
+      "title": "出行季福利！BOP保镖隐形车衣上海工厂店，蔚蓝工厂贴膜专属活动，锁价超划算，速来！#汽车维修保养 #车衣贴膜 #出行季 #上海工厂店 #工厂贴膜",
+      "author": "BOP保镖隐形车衣上海工厂店",
+      "published": "3天前",
+      "video_page_url": "https://www.douyin.com/video/7622352211028718793",
+      "cover_image_url": "https://p3-pc-sign.douyinpic.com/tos-cn-p-688c59/owBAMhpsD8BMsZVv9fVDVIQ4HgWCxe0BETq0La~tplv-dy-resize-origshort-autoq-75:330.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_SEARCH&sc=cover&se=false&x-expires=2090415600&x-signature=gAXgt4sif4bhQbi1yrOwxyUgSI4%3D"
+    },
+    {
+      "rank": 8,
+      "duration": "00:23",
+      "likes_or_heat": "0",
+      "title": "BOP保镖的乐路士守望者隐形车衣别错过！TPU材质，全车7.5mil基础款，上海工厂店到店服务！#汽车维修保养 #隐形车衣 #上海工厂 #乐路士",
+      "author": "BOP保镖隐形车衣上海工厂店",
+      "published": "2天前",
+      "video_page_url": "https://www.douyin.com/video/7622825920231530063",
+      "cover_image_url": "https://p3-pc-sign.douyinpic.com/tos-cn-p-688c59/owd4eAjjM3rWvzQJEBvDsKlbhi5b0IKgVAqgQV~tplv-dy-resize-origshort-autoq-75:330.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_SEARCH&sc=cover&se=false&x-expires=2090415600&x-signature=6L%2FinQPm%2FXuYgq13lN6RYqQh16w%3D"
+    },
+    {
+      "rank": 9,
+      "duration": "00:22",
+      "likes_or_heat": "0",
+      "title": "BOP保镖隐形车衣来啦！上海工厂店提供全车7.5milTPU材质亮面隐形车衣，给爱车贴心保护，速来！#汽车维修保养 #隐形车衣 #上海工厂",
+      "author": "BOP保镖隐形车衣上海工厂店",
+      "published": "2天前",
+      "video_page_url": "https://www.douyin.com/video/7622811959683461843",
+      "cover_image_url": "https://p3-pc-sign.douyinpic.com/tos-cn-p-688c59/oII6S4PIq39MAR9K3QdT3h0fDOgh5KHysQ4ADx~tplv-dy-resize-origshort-autoq-75:330.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_SEARCH&sc=cover&se=false&x-expires=2090415600&x-signature=y2f5F9e03VVM9suxs43CxdiJw3U%3D"
+    },
+    {
+      "rank": 10,
+      "duration": "00:41",
+      "likes_or_heat": "1010",
+      "title": "在上海您的爱车需要贴膜可以过来看看，大品牌车衣 明码标价，拒绝三无产品，5年以上大师傅装贴，贴完验收满意付款#BOP保镖车衣 #上海贴膜 #汽车知识分享 #专车专用车衣 #改色膜案例分享",
+      "author": "BOP保镖隐形车衣艺致佳(旗舰店)",
+      "published": "3周前",
+      "video_page_url": "https://www.douyin.com/video/7614780947540752611",
+      "cover_image_url": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/38c7b74ca201afcc96dafffc44ef6b13~tplv-dy-resize-origshort-autoq-75:330.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_SEARCH&sc=cover&se=false&x-expires=2090415600&x-signature=O9xgC5b4Fe8feq7mgHmQ8zF8wT8%3D"
+    },
+    {
+      "rank": 11,
+      "duration": "00:10",
+      "likes_or_heat": "30",
+      "title": "砖头干车衣，真相竟然是？ 砖头直接往机盖上招呼，这哐哐大力猛砸，车衣扛住了吗？ 敢测，就敢给你看真相 今晚来超哥直播间，现场重新给你测试 #上海汽车贴膜 #bop保镖隐形车衣 #上海隐形车衣推荐 #上海保镖车衣工厂店 #车衣暴力测试",
+      "author": "BOP保镖隐形车衣上海工厂店",
+      "published": "2周前",
+      "video_page_url": "https://www.douyin.com/video/7617062133636812047",
+      "cover_image_url": "https://p3-pc-sign.douyinpic.com/tos-cn-i-dy/4bf02ae273c1414b86fe0a336772cb18~tplv-dy-resize-origshort-autoq-75:330.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_SEARCH&sc=cover&se=false&x-expires=2090415600&x-signature=h8wNU5Tuv%2FVDRUZFtQ0G66fnlDw%3D"
+    },
+    {
+      "rank": 12,
+      "duration": "01:32",
+      "likes_or_heat": "5",
+      "title": "上海BOP保镖浦东工厂店，车衣刮蹭案例",
+      "author": "BOP隐形车衣上海工厂店（浦东）",
+      "published": "3月前",
+      "video_page_url": "https://www.douyin.com/video/7588411661662512869",
+      "cover_image_url": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oM3gERBpEwbIMt9ZFE4DfBfAPDyDTFhQ3oldUA~tplv-dy-resize-origshort-autoq-75:330.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_SEARCH&sc=cover&se=false&x-expires=2090415600&x-signature=GXDIX%2F%2BbJD09LQjdeAk1BbetSc0%3D"
+    },
+    {
+      "rank": 13,
+      "duration": "03:40",
+      "likes_or_heat": "5",
+      "title": "上海BOP保镖浦东工厂店！享界S9T车衣施工标准， #车衣 #隐形车衣 #bop保镖隐形车衣 #上海贴车衣 #汽车贴膜",
+      "author": "BOP隐形车衣上海工厂店（浦东）",
+      "published": "3月前",
+      "video_page_url": "https://www.douyin.com/video/7589906978266738597",
+      "cover_image_url": "https://p3-pc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oQ9eLGEQIEwpttVfRxFnU9FHWDh28AAlDBL9Ch~tplv-dy-resize-origshort-autoq-75:330.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_SEARCH&sc=cover&se=false&x-expires=2090415600&x-signature=0thVEV57TaEIxh7w8VMoNARey60%3D"
+    },
+    {
+      "rank": 14,
+      "duration": "02:08",
+      "likes_or_heat": "274",
+      "title": "隐形车衣装贴哪些部位？看极氪001这台车的细节，客户很满意#极氪001 #xpel #上海汽车贴膜店 #车衣推荐 #隐形车衣",
+      "author": "上海宝之尊XPEL旗舰店",
+      "published": "2周前",
+      "video_page_url": "https://www.douyin.com/video/7616307119641738725",
+      "cover_image_url": "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o44JEs6sw7r9AEjvpAICrhFDAIEyeofjEfAgDA~tplv-dy-resize-origshort-autoq-75:330.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_SEARCH&sc=cover&se=false&x-expires=2090415600&x-signature=jhDB3BftQhJIjqcTPetJvaU%2Bkko%3D"
+    },
+    {
+      "rank": 15,
+      "duration": "02:04",
+      "likes_or_heat": "6",
+      "title": "隐形车衣这几点如果不关心，那么入坑是必然的，记住：大的门店、专业的门店、靠谱的人，一次选对贴膜无忧#隐形车衣怎么选 #xpel #上海xpel #上海汽车贴膜店 #车衣怎么选",
+      "author": "上海宝之尊XPEL旗舰店",
+      "published": "1周前",
+      "video_page_url": "https://www.douyin.com/video/7620801695854049914",
+      "cover_image_url": "https://p9-pc-sign.douyinpic.com/tos-cn-i-0813c000-ce/o0PhrAAypDE8SeqCEtFEwaD7AwA9EtAIEwfNeo~tplv-dy-resize-origshort-autoq-75:330.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_SEARCH&sc=cover&se=false&x-expires=2090415600&x-signature=waFfWBFzZTW5%2BAM6y8q6iFTl39s%3D"
+    }
+  ]
+}
